@@ -221,3 +221,20 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# CommonShelf uses the root lib directory for application code.
+!/lib/
+!/lib/**
+
+# Next.js, local SQLite data and development files
+node_modules/
+.next/
+.commonshelf/
+.env*
+!.env.example
+*.tsbuildinfo
+*.test-build.mjs
+*.log
+.vercel/
+*.pem
+.DS_Store
